@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: agile-austin-b10ea03600-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: agile-austin-b10ea03600
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
